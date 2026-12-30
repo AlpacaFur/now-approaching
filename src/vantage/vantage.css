@@ -15,6 +15,7 @@
 body {
   margin: 0px;
   color: var(--foreground);
+  background: var(--background);
   font-family: sans-serif;
 }
 
@@ -349,7 +350,9 @@ video.fit {
   display: flex;
   flex-flow: column;
   gap: 10px;
-  transition: opacity 0.25s ease, transform 0.25s ease,
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
     display 0.25s ease allow-discrete;
   transform: scale(1);
   transform-origin: top center;
